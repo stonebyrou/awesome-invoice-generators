@@ -12,6 +12,7 @@ This list skips template galleries and accounting suites.
 - [Bill to PDF](https://billtopdf.com/estimate-maker/) — estimate, quote, and invoice forms. No account to download. Free PDFs include a small “Made with billtopdf.com” line.
 - [Invoice Generator](https://invoice-generator.com/) — invoice, estimate, and quote tools on their own URLs.
 - [Invoice Simple estimate maker](https://www.invoicesimple.com/estimate-template/estimate-maker) — an estimate tool on its own URL.
+- [Receipt Edit](https://receiptedit.com/invoice-generator) — invoice and receipt forms. No account to download a PDF.
 
 ## Which document
 
